@@ -34,7 +34,6 @@ const { title = "Roxas City & Capiz Heritage Guide" } = Astro.props;
   </head>
 
   <body class="min-h-screen flex flex-col">
-    <!-- GSAP Scroll Progress Bar (we will animate this in Chunk 4) -->
     <div class="fixed top-0 left-0 h-1 w-full bg-copper origin-left scale-x-0 z-50" data-progress-bar></div>
 
     <Header />
@@ -44,5 +43,10 @@ const { title = "Roxas City & Capiz Heritage Guide" } = Astro.props;
     </main>
 
     <Footer />
+    <script>
+      import { safeInit } from "../scripts/animations.js";
+
+      safeInit();
+    </script>
   </body>
 </html>
