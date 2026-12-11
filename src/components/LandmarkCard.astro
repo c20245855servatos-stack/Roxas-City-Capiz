@@ -5,12 +5,22 @@ interface Props {
     description: string;
     location: string;
     category: string;
+    image: string;
+    imageAlt: string;
   };
 }
 const { landmark } = Astro.props;
 ---
 
 <article class="flex flex-col overflow-hidden rounded-xl border border-slate-deep/10 bg-white shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md dark:border-white/10 dark:bg-[#20262e]">
+  {landmark.image && (
+    <img
+      src={landmark.image}
+      alt={landmark.imageAlt}
+      class="h-56 w-full object-cover"
+      loading="lazy"
+    />
+  )}
   <!-- Color band representing the category -->
   <div class="h-2 w-full bg-teal dark:bg-teal-light"></div>
   

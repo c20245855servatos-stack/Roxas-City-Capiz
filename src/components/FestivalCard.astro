@@ -4,12 +4,22 @@ interface Props {
     name: string;
     month: string;
     description: string;
+    image?: string;
+    imageAlt?: string;
   };
 }
 const { festival } = Astro.props;
 ---
 
 <article class="flex flex-col overflow-hidden rounded-xl border border-slate-deep/10 bg-white shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md dark:border-white/10 dark:bg-[#20262e]">
+  {festival.image && (
+    <img
+      src={festival.image}
+      alt={festival.imageAlt ?? festival.name}
+      class="h-56 w-full object-cover"
+      loading="lazy"
+    />
+  )}
   <div class="flex items-center justify-between border-b border-slate-deep/10 bg-pearl-dark px-6 py-4 dark:border-white/10 dark:bg-[#1a1f26]">
     <h3 class="font-display text-xl font-bold text-slate-deep dark:text-white">
       {festival.name}
