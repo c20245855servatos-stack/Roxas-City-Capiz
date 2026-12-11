@@ -1,0 +1,20 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Message Sent — Roxas City">
+  <section class="mx-auto flex min-h-[60vh] max-w-xl flex-col items-center justify-center px-6 py-24 text-center">
+    <div class="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-teal/10 text-teal dark:bg-teal/20 dark:text-teal-light">
+      <svg class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+      </svg>
+    </div>
+    <h1 class="font-display text-4xl font-bold text-slate-deep dark:text-white">Thank you!</h1>
+    <p class="mt-4 text-lg text-slate-light dark:text-gray-300">
+      Your message has been sent successfully. We will get back to you as soon as possible.
+    </p>
+    <a href="/" class="mt-8 rounded-full bg-copper px-8 py-3 font-semibold text-white transition hover:bg-copper-light">
+      Back to Home
+    </a>
+  </section>
+</BaseLayout>
