@@ -1,5 +1,5 @@
 import { Resend } from 'resend';
-import { getSecret } from 'astro:env/server';
+import { CONTACT_TO_EMAIL, RESEND_API_KEY, RESEND_FROM_EMAIL } from 'astro:env/server';
 
 export const prerender = false;
 
@@ -65,9 +65,9 @@ export const POST = async ({ request }) => {
     return respond(400, 'Please enter a valid name, email address, and message.');
   }
 
-  const apiKey = getSecret('RESEND_API_KEY');
-  const recipient = getSecret('CONTACT_TO_EMAIL');
-  const sender = getSecret('RESEND_FROM_EMAIL') || 'Roxas City & Capiz <onboarding@resend.dev>';
+  const apiKey = RESEND_API_KEY;
+  const recipient = CONTACT_TO_EMAIL;
+  const sender = RESEND_FROM_EMAIL || 'Roxas City & Capiz <onboarding@resend.dev>';
   if (!apiKey || !recipient) {
     console.error('Contact email is not configured. Set RESEND_API_KEY and CONTACT_TO_EMAIL.');
     return respond(503, 'The contact service is temporarily unavailable. Please try again later.');

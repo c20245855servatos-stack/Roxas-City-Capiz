@@ -1,72 +1,126 @@
 
 
-<form action="/api/contact" method="POST" class="flex flex-col gap-5" data-contact-form>
-  <div>
-    <label for="name" class="block text-sm font-semibold text-slate-deep dark:text-gray-300">Name</label>
-    <input 
-      type="text" 
-      id="name" 
-      name="name" 
-      required 
-      maxlength="100" 
-      autocomplete="name"
-      placeholder="Your Name" 
-      class="mt-2 w-full rounded-xl border border-slate-deep/15 bg-white px-4 py-3 text-slate-deep shadow-sm transition placeholder:text-slate-light/60 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20 dark:border-white/10 dark:bg-[#20262e] dark:text-white dark:placeholder:text-gray-500" 
-    />
-  </div>
-  
-  <div>
-    <label for="email" class="block text-sm font-semibold text-slate-deep dark:text-gray-300">Email</label>
-    <input 
-      type="email" 
-      id="email" 
-      name="email" 
-      required 
-      maxlength="254"
-      autocomplete="email"
-      placeholder="you@example.com" 
-      class="mt-2 w-full rounded-xl border border-slate-deep/15 bg-white px-4 py-3 text-slate-deep shadow-sm transition placeholder:text-slate-light/60 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20 dark:border-white/10 dark:bg-[#20262e] dark:text-white dark:placeholder:text-gray-500" 
-    />
-  </div>
-  
-  <div>
-    <label for="message" class="block text-sm font-semibold text-slate-deep dark:text-gray-300">Message</label>
-    <textarea 
-      id="message" 
-      name="message" 
-      rows="4" 
-      required 
-      maxlength="2000" 
-      placeholder="How can we help you?" 
-      spellcheck="true"
-      class="mt-2 w-full rounded-xl border border-slate-deep/15 bg-white px-4 py-3 text-slate-deep shadow-sm transition placeholder:text-slate-light/60 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20 dark:border-white/10 dark:bg-[#20262e] dark:text-white dark:placeholder:text-gray-500"
-    ></textarea>
-  </div>
+<div class="mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-slate-deep/10 bg-white shadow-xl shadow-slate-deep/5 dark:border-white/10 dark:bg-[#1a1f26]">
+  <div class="grid lg:grid-cols-[0.85fr_1.15fr]">
+    <aside class="relative isolate overflow-hidden bg-teal px-7 py-9 text-white sm:px-10 sm:py-12">
+      <div class="absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full border-[28px] border-white/10" aria-hidden="true"></div>
+      <div class="absolute -bottom-24 -left-20 -z-10 h-64 w-64 rounded-full bg-white/5" aria-hidden="true"></div>
 
-  <div class="absolute -left-[9999px]" aria-hidden="true">
-    <label for="website">Leave this field empty</label>
-    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-white/75">Capiz visitor support</p>
+      <h3 class="mt-8 max-w-sm font-display text-3xl font-bold leading-tight sm:text-4xl">
+        A little local help goes a long way.
+      </h3>
+      <p class="mt-5 max-w-sm leading-relaxed text-white/80">
+        Ask us about landmarks, festivals, and planning your visit to Roxas City and Capiz.
+      </p>
+
+      <div class="mt-10 flex items-start gap-4 rounded-2xl border border-white/15 bg-white/10 p-4">
+        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/15" aria-hidden="true">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3.75h5.25M21 12a8.25 8.25 0 0 1-12.31 7.17L3 21l1.83-5.69A8.25 8.25 0 1 1 21 12Z" />
+          </svg>
+        </span>
+        <p class="pt-1 text-sm leading-relaxed text-white/85">
+          Tell us what you’re looking for and we’ll point you in the right direction.
+        </p>
+      </div>
+
+      <p class="mt-8 text-xs leading-relaxed text-white/65">
+        Your contact details are used only to respond to your inquiry.
+      </p>
+    </aside>
+
+    <div class="px-6 py-8 sm:px-10 sm:py-10">
+      <div class="mb-7">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-copper">Send an inquiry</p>
+        <h3 class="mt-2 font-display text-2xl font-bold text-slate-deep dark:text-white sm:text-3xl">
+          How can we help?
+        </h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-light dark:text-gray-400">
+          Leave your details below and we’ll reply by email.
+        </p>
+      </div>
+
+      <form action="/api/contact" method="POST" class="flex flex-col gap-5" data-contact-form>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label for="name" class="block text-sm font-semibold text-slate-deep dark:text-gray-300">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              maxlength="100"
+              autocomplete="name"
+              placeholder="Your name"
+              class="mt-2 w-full rounded-xl border border-slate-deep/15 bg-pearl px-4 py-3 text-slate-deep shadow-sm transition placeholder:text-slate-light/60 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20 dark:border-white/10 dark:bg-[#20262e] dark:text-white dark:placeholder:text-gray-500"
+            />
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-semibold text-slate-deep dark:text-gray-300">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              maxlength="254"
+              autocomplete="email"
+              placeholder="you@example.com"
+              class="mt-2 w-full rounded-xl border border-slate-deep/15 bg-pearl px-4 py-3 text-slate-deep shadow-sm transition placeholder:text-slate-light/60 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20 dark:border-white/10 dark:bg-[#20262e] dark:text-white dark:placeholder:text-gray-500"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm font-semibold text-slate-deep dark:text-gray-300">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            maxlength="2000"
+            placeholder="How can we help you?"
+            spellcheck="true"
+            class="mt-2 w-full resize-y rounded-xl border border-slate-deep/15 bg-pearl px-4 py-3 text-slate-deep shadow-sm transition placeholder:text-slate-light/60 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/20 dark:border-white/10 dark:bg-[#20262e] dark:text-white dark:placeholder:text-gray-500"
+          ></textarea>
+        </div>
+
+        <div class="absolute -left-[9999px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
+          <label for="website">Leave this field empty</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <p
+          data-form-status
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          class="hidden rounded-xl border px-4 py-3 text-sm"
+        ></p>
+
+        <button
+          type="submit"
+          data-submit-button
+          class="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-teal px-6 py-3.5 font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-teal-light hover:shadow-lg focus-visible:outline-offset-4 disabled:cursor-not-allowed disabled:opacity-70"
+        >
+          <span data-submit-label>Send Message</span>
+          <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+          </svg>
+        </button>
+      </form>
+    </div>
   </div>
-
-  <p
-    data-form-status
-    role="status"
-    aria-live="polite"
-    aria-atomic="true"
-    class="hidden rounded-xl border px-4 py-3 text-sm"
-  ></p>
-
-  <button type="submit" data-submit-button class="mt-2 rounded-full bg-teal px-6 py-3.5 font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-teal-light hover:shadow-lg focus-visible:outline-offset-4 disabled:cursor-not-allowed disabled:opacity-70">
-    Send Message
-  </button>
-</form>
+</div>
 
 <script>
   const form = document.querySelector<HTMLFormElement>("[data-contact-form]");
   const status = form?.querySelector<HTMLElement>("[data-form-status]");
   const submitButton = form?.querySelector<HTMLButtonElement>("[data-submit-button]");
+  const submitLabel = submitButton?.querySelector<HTMLElement>("[data-submit-label]");
 
-  if (form && status && submitButton) {
+  if (form && status && submitButton && submitLabel) {
     const showStatus = (message: string, isError = false) => {
       status.hidden = false;
       status.setAttribute("role", isError ? "alert" : "status");
@@ -82,7 +136,8 @@
       if (!form.reportValidity()) return;
 
       submitButton.disabled = true;
-      submitButton.textContent = "Sending...";
+      submitButton.setAttribute("aria-busy", "true");
+      submitLabel.textContent = "Sending...";
       showStatus("Sending your message...");
 
       try {
@@ -110,7 +165,8 @@
         showStatus("We couldn't send your message. Check your connection and try again.", true);
       } finally {
         submitButton.disabled = false;
-        submitButton.textContent = "Send Message";
+        submitButton.removeAttribute("aria-busy");
+        submitLabel.textContent = "Send Message";
       }
     });
   }
