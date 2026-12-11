@@ -1,0 +1,62 @@
+---
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/landmarks", label: "Landmarks" },
+  { href: "/festivals", label: "Festivals" },
+  { href: "/visit", label: "Visit" },
+];
+
+const current = Astro.url.pathname;
+---
+
+<header class="sticky top-0 z-40 border-b border-slate-deep/10 bg-pearl/90 backdrop-blur-md dark:border-white/10 dark:bg-[#1a1f26]/90 transition-colors">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+    
+    <!-- Brand -->
+    <a href="/" class="flex items-center gap-2">
+      <span class="text-xl font-display font-bold text-teal dark:text-teal-light">
+        Roxas City
+      </span>
+      <span class="hidden text-sm text-slate-light sm:inline dark:text-gray-400">& Capiz</span>
+    </a>
+
+    <!-- Nav + Toggle -->
+    <div class="flex items-center gap-3 sm:gap-6">
+      <nav class="flex gap-2 sm:gap-4">
+        {navLinks.map((link) => {
+          const isActive = link.href === "/" ? current === "/" : current.startsWith(link.href);
+          return (
+            <a href={link.href} class:list={[
+              "rounded-md px-2 py-1 text-sm font-medium transition-colors sm:px-3",
+              isActive ? "text-copper dark:text-copper-light" : "text-slate-deep hover:text-copper dark:text-gray-300 dark:hover:text-copper-light"
+            ]}>
+              {link.label}
+            </a>
+          );
+        })}
+      </nav>
+
+      <!-- Dark Mode Toggle -->
+      <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="flex h-9 w-9 items-center justify-center rounded-full border border-slate-deep/20 text-slate-deep hover:border-copper hover:text-copper dark:border-white/20 dark:text-gray-300 dark:hover:border-copper-light dark:hover:text-copper-light transition-colors">
+        <!-- Sun Icon (Shows in dark mode) -->
+        <svg class="hidden h-5 w-5 dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <!-- Moon Icon (Shows in light mode) -->
+        <svg class="block h-5 w-5 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("theme-toggle");
+  toggle?.addEventListener("click", () => {
+    const root = document.documentElement;
+    const isDark = root.classList.toggle("dark");
+    localStorage.setItem("theme", isDark ? "dark" : "light");
+  });
+</script>

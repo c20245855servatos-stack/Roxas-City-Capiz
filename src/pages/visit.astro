@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import Section from "../components/Section.astro";
+---
+
+<BaseLayout title="Visitor Guide & Tourism Desk — Roxas City">
+  <PageHeader 
+    title="Visitor Guide" 
+    subtitle="Practical information for planning your trip to Roxas City and Capiz." 
+  />
+
+  <Section title="Practical Information">
+    <div class="mx-auto max-w-4xl grid gap-8 sm:grid-cols-3">
+      <div class="text-center">
+        <h3 class="font-bold text-teal dark:text-teal-light">How to Get There</h3>
+        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">Fly directly to Roxas Airport (RXS) from Manila or Cebu, or take a bus from Iloilo City.</p>
+      </div>
+      <div class="text-center">
+        <h3 class="font-bold text-teal dark:text-teal-light">Best Months to Visit</h3>
+        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">Visit between April and May for the best festivals and summer weather.</p>
+      </div>
+      <div class="text-center">
+        <h3 class="font-bold text-teal dark:text-teal-light">Tourism Office</h3>
+        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">Open 8:00 AM – 5:00 PM, Monday to Friday, located at the Provincial Capitol.</p>
+      </div>
+    </div>
+  </Section>
+
+  <Section title="Tourism Inquiry / Feedback" id="contact" class="bg-pearl-dark dark:bg-[#20262e]">
+    <div class="mx-auto max-w-xl rounded-2xl border border-slate-deep/10 bg-pearl p-8 shadow-sm dark:border-white/10 dark:bg-[#1a1f26]">
+      <!-- Form placeholder: Will become the Resend form later -->
+      <form class="flex flex-col gap-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-slate-deep dark:text-gray-300">Name</label>
+          <input type="text" id="name" placeholder="Your Name" class="mt-1 w-full rounded-md border border-slate-deep/20 bg-white px-3 py-2 text-slate-deep dark:border-white/10 dark:bg-[#20262e] dark:text-white" />
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-slate-deep dark:text-gray-300">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" class="mt-1 w-full rounded-md border border-slate-deep/20 bg-white px-3 py-2 text-slate-deep dark:border-white/10 dark:bg-[#20262e] dark:text-white" />
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-slate-deep dark:text-gray-300">Message</label>
+          <textarea id="message" rows="4" placeholder="How can we help you?" class="mt-1 w-full rounded-md border border-slate-deep/20 bg-white px-3 py-2 text-slate-deep dark:border-white/10 dark:bg-[#20262e] dark:text-white"></textarea>
+        </div>
+        <button type="button" class="mt-2 rounded-md bg-teal px-6 py-2 font-semibold text-white transition hover:bg-teal-light">Send Message</button>
+      </form>
+    </div>
+  </Section>
+</BaseLayout>

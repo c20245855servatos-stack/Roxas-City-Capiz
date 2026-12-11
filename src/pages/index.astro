@@ -1,31 +1,54 @@
 ---
-import '../styles/global.css';
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/Section.astro";
 ---
 
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Roxas City & Capiz — Heritage Guide</title>
-  </head>
-  <body class="bg-pearl text-slate-deep font-sans min-h-screen">
-    <main class="flex min-h-screen flex-col items-center justify-center px-6 text-center">
-      <p class="mb-3 text-sm tracking-widest uppercase text-copper">
-        Cultural Heritage Guide
-      </p>
-      <h1 class="text-4xl md:text-6xl font-bold text-teal">
-        Roxas City &amp; Capiz
+<BaseLayout title="Roxas City & Capiz — Home">
+  <!-- Hero -->
+  <section class="relative flex min-h-[70vh] items-center justify-center overflow-hidden bg-teal px-6 py-24 text-center text-white">
+    <div class="relative z-10 max-w-3xl">
+      <p class="mb-4 text-sm font-semibold tracking-widest text-copper-light uppercase">Cultural Heritage Guide</p>
+      <h1 class="font-display text-5xl font-bold sm:text-6xl md:text-7xl" data-hero-title>
+        Roxas City & Capiz
       </h1>
-      <p class="mt-4 max-w-xl text-lg">
-        Seafood Capital &amp; Panay Bell Heritage Guide
+      <p class="mt-6 text-lg text-teal-light sm:text-xl" data-hero-tagline>
+        Seafood Capital & Panay Bell Heritage Guide
       </p>
-      <a
-        href="/landmarks"
-        class="mt-8 inline-block rounded-full bg-teal px-8 py-3 text-white font-semibold hover:bg-copper transition-colors"
-      >
-        Explore Landmarks
+      <div class="mt-10" data-hero-cta>
+        <a href="/landmarks" class="inline-block rounded-full bg-copper px-8 py-3 font-semibold text-white transition hover:bg-copper-light">
+          Explore Landmarks
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <Section title="Welcome to Roxas City">
+    <div class="mx-auto max-w-3xl text-center text-lg text-slate-light dark:text-gray-300 leading-relaxed">
+      <p>
+        Roxas City is known as the Seafood Capital of the Philippines, located in the province of Capiz on the island of Panay. 
+        It is a destination rich in history, from the 19th-century Panay Bell to vibrant cultural festivals that celebrate the 
+        heritage of the Capiznon people.
+      </p>
+    </div>
+  </Section>
+
+  <!-- Featured Highlights (Placeholder for Data) -->
+  <Section title="Featured Highlights" subtitle="Discover our top landmarks and festivals" class="bg-pearl-dark dark:bg-[#20262e]">
+    <div class="grid gap-8 md:grid-cols-2">
+      <div class="rounded-xl border border-slate-deep/10 bg-pearl p-8 text-center dark:border-white/10 dark:bg-[#1a1f26]">
+        <h3 class="font-display text-xl font-bold text-teal dark:text-teal-light">Santa Monica Church</h3>
+        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">Home of the historic 10-ton Panay Bell, a symbol of Capiznon faith and craftsmanship.</p>
+      </div>
+      <div class="rounded-xl border border-slate-deep/10 bg-pearl p-8 text-center dark:border-white/10 dark:bg-[#1a1f26]">
+        <h3 class="font-display text-xl font-bold text-teal dark:text-teal-light">Sinadya sa Halaran</h3>
+        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">A grand festival every May celebrating the abundant seafood and cultural richness of the city.</p>
+      </div>
+    </div>
+    <div class="mt-12 text-center">
+      <a href="/landmarks" class="font-semibold text-copper hover:underline dark:text-copper-light">
+        View all heritage sites &rarr;
       </a>
-    </main>
-  </body>
-</html>
+    </div>
+  </Section>
+</BaseLayout>

@@ -2,7 +2,36 @@
 
 @theme {
   --color-pearl: #F5F0E8;
+  --color-pearl-dark: #EAE2D4;
   --color-slate-deep: #2C3E50;
+  --color-slate-light: #4A5F78;
   --color-copper: #B87333;
+  --color-copper-light: #D18F52;
   --color-teal: #1A6B6B;
+  --color-teal-light: #2A8A8A;
+  
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+/* Base body styles */
+body {
+  background-color: var(--color-pearl);
+  color: var(--color-slate-deep);
+  font-family: var(--font-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode overrides for body */
+.dark body {
+  background-color: #1a1f26;
+  color: #e5e7eb;
+}
+
+/* Update theme variables inside dark mode for components using them */
+.dark {
+  --color-pearl: #1a1f26;
+  --color-pearl-dark: #222831;
+  --color-slate-deep: #e5e7eb;
+  --color-slate-light: #b0b8c4;
 }
