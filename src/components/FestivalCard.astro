@@ -1,0 +1,27 @@
+---
+interface Props {
+  festival: {
+    name: string;
+    month: string;
+    description: string;
+  };
+}
+const { festival } = Astro.props;
+---
+
+<article class="flex flex-col overflow-hidden rounded-xl border border-slate-deep/10 bg-white shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md dark:border-white/10 dark:bg-[#20262e]">
+  <div class="flex items-center justify-between border-b border-slate-deep/10 bg-pearl-dark px-6 py-4 dark:border-white/10 dark:bg-[#1a1f26]">
+    <h3 class="font-display text-xl font-bold text-slate-deep dark:text-white">
+      {festival.name}
+    </h3>
+    <span class="rounded-full bg-copper px-3 py-1 text-xs font-bold text-white uppercase tracking-wider">
+      {festival.month}
+    </span>
+  </div>
+  
+  <div class="p-6">
+    <p class="text-sm leading-relaxed text-slate-light dark:text-gray-300">
+      {festival.description}
+    </p>
+  </div>
+</article>

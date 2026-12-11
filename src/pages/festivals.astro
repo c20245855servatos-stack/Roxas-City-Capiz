@@ -2,6 +2,8 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHeader from "../components/PageHeader.astro";
 import Section from "../components/Section.astro";
+import FestivalCard from "../components/FestivalCard.astro";
+import { festivals } from "../data/festivals";
 ---
 
 <BaseLayout title="Festivals & Cultural Calendar — Roxas City">
@@ -11,24 +13,20 @@ import Section from "../components/Section.astro";
   />
 
   <Section>
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
-      <!-- Placeholder Cards (You will replace this with real data in Chunk 3) -->
-      {[1, 2, 3, 4].map((item) => (
-        <div class="rounded-xl border border-slate-deep/10 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-[#20262e]">
-          <div class="mb-4 h-40 rounded-lg bg-copper/20 dark:bg-copper/10"></div>
-          <h3 class="font-display text-xl font-bold text-slate-deep dark:text-white">Festival Name {item}</h3>
-          <p class="mt-2 text-sm text-slate-light dark:text-gray-400">Details about the annual celebration, food fairs, and street dances.</p>
-        </div>
+    <div class="grid gap-6 sm:grid-cols-2">
+      {festivals.map((festival) => (
+        <FestivalCard festival={festival} />
       ))}
     </div>
   </Section>
 
   <Section title="Visitor Etiquette & Tips" class="bg-pearl-dark dark:bg-[#20262e]">
     <div class="mx-auto max-w-3xl text-slate-light dark:text-gray-300">
-      <ul class="list-inside list-disc space-y-2">
+      <ul class="list-inside list-disc space-y-3">
         <li>Respect local religious traditions during church visits and processions.</li>
         <li>Always ask for permission before taking photos of locals or private property.</li>
         <li>Dispose of waste properly, especially when visiting natural attractions.</li>
+        <li>Dress modestly when entering churches or attending religious events.</li>
       </ul>
     </div>
   </Section>

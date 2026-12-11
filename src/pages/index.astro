@@ -1,6 +1,14 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Section from "../components/Section.astro";
+import LandmarkCard from "../components/LandmarkCard.astro";
+import FestivalCard from "../components/FestivalCard.astro";
+import { landmarks } from "../data/landmarks";
+import { festivals } from "../data/festivals";
+
+// Get top 3 landmarks and top 2 festivals
+const featuredLandmarks = landmarks.slice(0, 3);
+const featuredFestivals = festivals.slice(0, 2);
 ---
 
 <BaseLayout title="Roxas City & Capiz — Home">
@@ -33,21 +41,27 @@ import Section from "../components/Section.astro";
     </div>
   </Section>
 
-  <!-- Featured Highlights (Placeholder for Data) -->
+  <!-- Featured Highlights (Data Driven) -->
   <Section title="Featured Highlights" subtitle="Discover our top landmarks and festivals" class="bg-pearl-dark dark:bg-[#20262e]">
-    <div class="grid gap-8 md:grid-cols-2">
-      <div class="rounded-xl border border-slate-deep/10 bg-pearl p-8 text-center dark:border-white/10 dark:bg-[#1a1f26]">
-        <h3 class="font-display text-xl font-bold text-teal dark:text-teal-light">Santa Monica Church</h3>
-        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">Home of the historic 10-ton Panay Bell, a symbol of Capiznon faith and craftsmanship.</p>
-      </div>
-      <div class="rounded-xl border border-slate-deep/10 bg-pearl p-8 text-center dark:border-white/10 dark:bg-[#1a1f26]">
-        <h3 class="font-display text-xl font-bold text-teal dark:text-teal-light">Sinadya sa Halaran</h3>
-        <p class="mt-2 text-sm text-slate-light dark:text-gray-400">A grand festival every May celebrating the abundant seafood and cultural richness of the city.</p>
-      </div>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {featuredLandmarks.map((landmark) => (
+        <LandmarkCard landmark={landmark} />
+      ))}
     </div>
-    <div class="mt-12 text-center">
+    
+    <div class="mt-12 grid gap-6 sm:grid-cols-2">
+      {featuredFestivals.map((festival) => (
+        <FestivalCard festival={festival} />
+      ))}
+    </div>
+    
+    <div class="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
       <a href="/landmarks" class="font-semibold text-copper hover:underline dark:text-copper-light">
         View all heritage sites &rarr;
+      </a>
+      <span class="hidden text-slate-light sm:inline">|</span>
+      <a href="/festivals" class="font-semibold text-copper hover:underline dark:text-copper-light">
+        View all festivals &rarr;
       </a>
     </div>
   </Section>
