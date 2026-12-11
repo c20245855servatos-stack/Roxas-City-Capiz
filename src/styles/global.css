@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pearl: #F5F0E8;
+  --color-slate-deep: #2C3E50;
+  --color-copper: #B87333;
+  --color-teal: #1A6B6B;
+}

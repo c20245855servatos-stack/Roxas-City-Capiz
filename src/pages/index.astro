@@ -1,16 +1,31 @@
 ---
+import '../styles/global.css';
 ---
 
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roxas City & Capiz — Heritage Guide</title>
+  </head>
+  <body class="bg-pearl text-slate-deep font-sans min-h-screen">
+    <main class="flex min-h-screen flex-col items-center justify-center px-6 text-center">
+      <p class="mb-3 text-sm tracking-widest uppercase text-copper">
+        Cultural Heritage Guide
+      </p>
+      <h1 class="text-4xl md:text-6xl font-bold text-teal">
+        Roxas City &amp; Capiz
+      </h1>
+      <p class="mt-4 max-w-xl text-lg">
+        Seafood Capital &amp; Panay Bell Heritage Guide
+      </p>
+      <a
+        href="/landmarks"
+        class="mt-8 inline-block rounded-full bg-teal px-8 py-3 text-white font-semibold hover:bg-copper transition-colors"
+      >
+        Explore Landmarks
+      </a>
+    </main>
+  </body>
 </html>
