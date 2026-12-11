@@ -11,26 +11,27 @@ interface Props {
 const { festival } = Astro.props;
 ---
 
-<article class="flex flex-col overflow-hidden rounded-xl border border-slate-deep/10 bg-white shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md dark:border-white/10 dark:bg-[#20262e]">
+<article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-deep/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-deep/10 dark:border-white/10 dark:bg-[#20262e] dark:hover:shadow-black/20">
   {festival.image && (
     <img
       src={festival.image}
       alt={festival.imageAlt ?? festival.name}
-      class="h-56 w-full object-cover"
+      class="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-105"
       loading="lazy"
+      decoding="async"
     />
   )}
-  <div class="flex items-center justify-between border-b border-slate-deep/10 bg-pearl-dark px-6 py-4 dark:border-white/10 dark:bg-[#1a1f26]">
-    <h3 class="font-display text-xl font-bold text-slate-deep dark:text-white">
+  <div class="flex items-center justify-between gap-4 border-b border-slate-deep/10 bg-pearl-dark px-6 py-4 dark:border-white/10 dark:bg-[#1a1f26]">
+    <h3 class="font-display text-xl font-bold leading-snug text-slate-deep dark:text-white">
       {festival.name}
     </h3>
-    <span class="rounded-full bg-copper px-3 py-1 text-xs font-bold text-white uppercase tracking-wider">
+    <span class="shrink-0 rounded-full bg-copper px-3 py-1.5 text-xs font-bold text-white uppercase tracking-wider">
       {festival.month}
     </span>
   </div>
   
-  <div class="p-6">
-    <p class="text-sm leading-relaxed text-slate-light dark:text-gray-300">
+  <div class="flex-1 p-6 sm:p-7">
+    <p class="text-sm leading-7 text-slate-light dark:text-gray-300">
       {festival.description}
     </p>
   </div>

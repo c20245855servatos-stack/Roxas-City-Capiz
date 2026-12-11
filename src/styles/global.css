@@ -1,37 +1,57 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-pearl: #F5F0E8;
-  --color-pearl-dark: #EAE2D4;
-  --color-slate-deep: #2C3E50;
-  --color-slate-light: #4A5F78;
-  --color-copper: #B87333;
-  --color-copper-light: #D18F52;
-  --color-teal: #1A6B6B;
-  --color-teal-light: #2A8A8A;
-  
+  --color-pearl: #f5f0e8;
+  --color-pearl-dark: #eae2d4;
+  --color-slate-deep: #2c3e50;
+  --color-slate-light: #4a5f78;
+  --color-copper: #b87333;
+  --color-copper-light: #d18f52;
+  --color-teal: #1a6b6b;
+  --color-teal-light: #2a8a8a;
+
   --font-display: "Playfair Display", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
 }
 
-/* Base body styles */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--color-pearl);
   color: var(--color-slate-deep);
   font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Dark mode overrides for body */
 .dark body {
   background-color: #1a1f26;
   color: #e5e7eb;
 }
 
-/* Update theme variables inside dark mode for components using them */
 .dark {
   --color-pearl: #1a1f26;
   --color-pearl-dark: #222831;
   --color-slate-deep: #e5e7eb;
   --color-slate-light: #b0b8c4;
+}
+
+::selection {
+  background-color: var(--color-teal);
+  color: white;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-copper);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

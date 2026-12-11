@@ -6,9 +6,11 @@ interface Props {
 const { title, subtitle } = Astro.props;
 ---
 
-<section class="border-b border-slate-deep/10 bg-pearl-dark py-16 dark:border-white/10 dark:bg-[#20262e] transition-colors" data-page-header>
-  <div class="mx-auto max-w-6xl px-6 text-center">
-    <h1 class="font-display text-4xl font-bold text-slate-deep dark:text-white sm:text-5xl">{title}</h1>
-    {subtitle && <p class="mx-auto mt-4 max-w-2xl text-lg text-slate-light dark:text-gray-300">{subtitle}</p>}
+<section class="relative isolate overflow-hidden border-b border-slate-deep/10 bg-gradient-to-br from-pearl-dark via-pearl to-pearl-dark py-16 transition-colors dark:border-white/10 dark:from-[#20262e] dark:via-[#1a1f26] dark:to-[#20262e] sm:py-20" data-page-header>
+  <div class="pointer-events-none absolute -right-20 -top-28 -z-10 h-80 w-80 rounded-full bg-copper/10 blur-3xl" aria-hidden="true"></div>
+  <div class="mx-auto max-w-7xl px-6 text-center">
+    <p class="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-copper dark:text-copper-light">Discover Capiz</p>
+    <h1 class="font-display text-4xl font-bold tracking-tight text-slate-deep dark:text-white sm:text-5xl md:text-6xl">{title}</h1>
+    {subtitle && <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-light dark:text-gray-300 sm:text-lg">{subtitle}</p>}
   </div>
 </section>

@@ -31,7 +31,6 @@ export function initAnimations() {
   if (pageHeader) {
     gsap.from(pageHeader, {
       y: 24,
-      opacity: 0,
       duration: 0.65,
       ease: "power3.out",
       scrollTrigger: {
@@ -48,7 +47,6 @@ export function initAnimations() {
 
     gsap.from(cards, {
       y: 24,
-      opacity: 0,
       duration: 0.6,
       stagger: 0.1,
       ease: "power2.out",

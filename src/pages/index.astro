@@ -13,42 +13,120 @@ const featuredFestivals = festivals.slice(0, 2);
 
 <BaseLayout title="Roxas City & Capiz — Home">
   <!-- Hero -->
-  <section data-hero class="relative flex min-h-[70vh] items-center justify-center overflow-hidden bg-teal px-6 py-24 text-center text-white">
-    <img
-      src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Capiz_Capitol%2C_Roxas_City_Fountain_%28Roxas%2C_Capiz%3B_04-07-2024%29.jpg/1920px-Capiz_Capitol%2C_Roxas_City_Fountain_%28Roxas%2C_Capiz%3B_04-07-2024%29.jpg"
-      alt=""
-      aria-hidden="true"
-      fetchpriority="high"
-      data-hero-background
-      class="absolute inset-0 h-full w-full object-cover"
-    />
-    <div class="absolute inset-0 bg-teal/70"></div>
-    <div class="relative z-10 max-w-3xl">
-      <p class="mb-4 text-sm font-semibold tracking-widest text-copper-light uppercase">Cultural Heritage Guide</p>
-      <h1 class="font-display text-5xl font-bold sm:text-6xl md:text-7xl" data-hero-title>
-        Roxas City & Capiz
-      </h1>
-      <p class="mt-6 text-lg text-white/90 sm:text-xl" data-hero-tagline>
-        Seafood Capital & Panay Bell Heritage Guide
-      </p>
-      <div class="mt-10" data-hero-cta>
-        <a href="/landmarks" class="inline-block rounded-full bg-copper px-8 py-3 font-semibold text-white transition hover:bg-copper-light">
-          Explore Landmarks
+  <section data-hero class="mx-auto w-full max-w-7xl px-4 py-4 sm:px-6 sm:py-8 lg:py-10">
+    <div class="grid overflow-hidden rounded-3xl border border-slate-deep/10 bg-pearl shadow-xl shadow-slate-deep/10 dark:border-white/10 dark:bg-[#20262e] dark:shadow-black/20 lg:grid-cols-[0.9fr_1.1fr]">
+      <div class="relative order-2 flex flex-col justify-center bg-gradient-to-br from-[#f3dfc5] via-pearl to-[#ead4b5] p-7 text-slate-deep dark:from-[#252a2d] dark:via-[#1a1f26] dark:to-[#263a3a] sm:p-10 lg:order-1 lg:p-14">
+        <p class="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-copper/20 bg-copper/10 px-4 py-2 text-xs font-bold tracking-[0.18em] text-copper uppercase dark:text-copper-light">
+          <span class="h-2 w-2 rounded-full bg-copper dark:bg-copper-light" aria-hidden="true"></span>
+          Cultural Heritage Guide
+        </p>
+        <h1 class="max-w-xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-slate-deep dark:text-white sm:text-5xl xl:text-6xl" data-hero-title>
+          Roxas City <span class="text-teal dark:text-teal-light">&amp; Capiz</span>
+        </h1>
+        <p class="mt-5 max-w-lg text-base leading-relaxed text-slate-light dark:text-gray-300 sm:text-lg" data-hero-tagline>
+          Seafood Capital &amp; Panay Bell Heritage Guide
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-3" data-hero-cta>
+          <a href="/landmarks" class="inline-flex items-center gap-2 rounded-full bg-teal px-6 py-3.5 font-semibold text-white shadow-lg shadow-teal/20 transition hover:-translate-y-0.5 hover:bg-teal-light hover:shadow-xl focus-visible:outline-offset-4">
+            Explore Landmarks <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="/festivals" class="inline-flex items-center rounded-full border border-slate-deep/15 px-6 py-3.5 font-semibold text-slate-deep transition hover:border-teal hover:text-teal dark:border-white/20 dark:text-white dark:hover:border-teal-light dark:hover:text-teal-light">
+            Discover Festivals
+          </a>
+        </div>
+      </div>
+
+      <div data-hero-carousel role="region" aria-label="Roxas City photo carousel" aria-roledescription="carousel" class="relative order-1 min-h-[280px] overflow-hidden bg-teal sm:min-h-[380px] lg:order-2 lg:min-h-[620px]">
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Capiz_Capitol%2C_Roxas_City_Fountain_%28Roxas%2C_Capiz%3B_04-07-2024%29.jpg/1920px-Capiz_Capitol%2C_Roxas_City_Fountain_%28Roxas%2C_Capiz%3B_04-07-2024%29.jpg"
+          alt="Capiz Provincial Capitol and fountain in Roxas City"
+          fetchpriority="high"
+          data-hero-background
+          data-carousel-slide
+          data-credit="Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)"
+          data-credit-href="https://commons.wikimedia.org/wiki/File:Capiz_Capitol,_Roxas_City_Fountain_(Roxas,_Capiz;_04-07-2024).jpg"
+          class="absolute inset-0 h-full w-full object-cover opacity-100 transition-opacity duration-700"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwLrozwIsJsTpwv2ekdRfIuzrQeFD5-r4MdJ7JliAogB_DTGyklLi05Ep1&amp;s=10"
+          alt="A tourism photo of Roxas City and Capiz"
+          loading="lazy"
+          data-carousel-slide
+          data-credit="View image source"
+          data-credit-href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwLrozwIsJsTpwv2ekdRfIuzrQeFD5-r4MdJ7JliAogB_DTGyklLi05Ep1&amp;s=10"
+          aria-hidden="true"
+          class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700"
+        />
+        <img
+          src="https://besttouristspotinroxascity.weebly.com/uploads/6/1/9/8/6198114/9481034_orig.jpg"
+          alt="A tourism photo of Roxas City and Capiz"
+          loading="lazy"
+          data-carousel-slide
+          data-credit="View image source"
+          data-credit-href="https://besttouristspotinroxascity.weebly.com/uploads/6/1/9/8/6198114/9481034_orig.jpg"
+          aria-hidden="true"
+          class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYVREotGWTzgXiYFC47XS-s6q7ZZiU273Ct1oH805KIP-CeQ-CeiIp6_VR&amp;s=10"
+          alt="A tourism photo of Roxas City and Capiz"
+          loading="lazy"
+          data-carousel-slide
+          data-credit="View image source"
+          data-credit-href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYVREotGWTzgXiYFC47XS-s6q7ZZiU273Ct1oH805KIP-CeQ-CeiIp6_VR&amp;s=10"
+          aria-hidden="true"
+          class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700"
+        />
+        <img
+          src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiJJOznEUjQtxL7cFz2nG4WYf2zKFLrsC-loov0JCccscMVJSV-Cm0UMP82StwK1X4i2WoTb3PBVJ68E9bTVeP_d139YGst6q6AiMUjmx9o0N1Byf7B-zBYHF-CM06E00CaaO-2eOnlgg1l678qcMrbwbvFohufHyfKEclpFNnzcONN2yeM_IfTr6vgg/s1600/4.jpg"
+          alt="A tourism photo of Roxas City and Capiz"
+          loading="lazy"
+          data-carousel-slide
+          data-credit="View image source"
+          data-credit-href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiJJOznEUjQtxL7cFz2nG4WYf2zKFLrsC-loov0JCccscMVJSV-Cm0UMP82StwK1X4i2WoTb3PBVJ68E9bTVeP_d139YGst6q6AiMUjmx9o0N1Byf7B-zBYHF-CM06E00CaaO-2eOnlgg1l678qcMrbwbvFohufHyfKEclpFNnzcONN2yeM_IfTr6vgg/s1600/4.jpg"
+          aria-hidden="true"
+          class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700"
+        />
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/5"></div>
+        <button type="button" data-carousel-previous aria-label="Previous photo" class="absolute left-4 top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/35 text-white shadow-lg backdrop-blur-sm transition hover:bg-black/55 focus-visible:outline-white">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"></path>
+          </svg>
+        </button>
+        <button type="button" data-carousel-next aria-label="Next photo" class="absolute right-4 top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/35 text-white shadow-lg backdrop-blur-sm transition hover:bg-black/55 focus-visible:outline-white">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"></path>
+          </svg>
+        </button>
+        <div class="absolute bottom-4 left-4 z-10 flex items-center gap-2" role="group" aria-label="Choose a photo">
+          {Array.from({ length: 5 }, (_, index) => (
+            <button
+              type="button"
+              data-carousel-dot={index}
+              aria-label={`Show photo ${index + 1} of 5`}
+              aria-current={index === 0 ? "true" : undefined}
+              class:list={[
+                "h-2 rounded-full transition-all",
+                index === 0 ? "w-6 bg-white" : "w-2 bg-white/55 hover:bg-white/85",
+              ]}
+            ></button>
+          ))}
+        </div>
+        <a
+          data-carousel-credit
+          href="https://commons.wikimedia.org/wiki/File:Capiz_Capitol,_Roxas_City_Fountain_(Roxas,_Capiz;_04-07-2024).jpg"
+          class="absolute bottom-3 right-4 z-10 max-w-[62%] truncate rounded-full bg-black/35 px-3 py-2 text-[11px] text-white/90 backdrop-blur-sm"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)
         </a>
       </div>
     </div>
-    <a
-      href="https://commons.wikimedia.org/wiki/File:Capiz_Capitol,_Roxas_City_Fountain_(Roxas,_Capiz;_04-07-2024).jpg"
-      class="absolute bottom-3 right-4 z-10 text-xs text-white/80 underline underline-offset-2"
-      target="_blank"
-      rel="noreferrer"
-    >
-      Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)
-    </a>
   </section>
 
   <!-- Overview -->
-  <Section title="Welcome to Roxas City">
+  <Section title="Welcome to Roxas City" subtitle="Discover the heritage, culture, and coastal character of Capiz.">
     <div class="mx-auto max-w-3xl text-center text-lg text-slate-light dark:text-gray-300 leading-relaxed">
       <p>
         Roxas City is known as the Seafood Capital of the Philippines, located in the province of Capiz on the island of Panay. 
@@ -83,3 +161,9 @@ const featuredFestivals = festivals.slice(0, 2);
     </div>
   </Section>
 </BaseLayout>
+
+<script>
+  import { initHeroCarousel } from "../scripts/hero-carousel.js";
+
+  initHeroCarousel();
+</script>
